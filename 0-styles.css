@@ -1,0 +1,63 @@
+ul {
+
+body {
+	background: #f8f8f8;
+	font-family: Arial, sans-serif;
+}
+
+
+	display: flex;
+	justify-content: center;
+	align-items: flex-start;
+	list-style: none;
+	padding: 0;
+	margin: 60px 0 0 0;
+	gap: 30px;
+}
+
+li {
+	display: flex;
+	flex-direction: column;
+	align-items: center;
+	justify-content: flex-start;
+	min-width: 235px;
+	min-height: 370px;
+	background: #fff;
+	border: 2.4px solid #888;
+	border-radius: 12px;
+	box-sizing: border-box;
+	margin: 0;
+	box-shadow: 0 2px 8px rgba(0,0,0,0.03);
+	position: relative;
+    background-color: #f6f5f5;
+}
+
+li .icon {
+	display: block;
+	width: 180px;
+	height: 240px;
+	background-image: url('0-sprite.png');
+	background-repeat: no-repeat;
+	margin-top: 20px;
+	margin-left: 0;
+	background-size: 540px 250px;
+}
+
+.i-html {
+	background-position: 0 0;
+}
+
+.i-css {
+	background-position: -180px 0;
+}
+
+.i-js {
+	background-position: -360px 0;
+}
+li {
+	font-size: 2.1rem;
+	font-family: Times New Roman, Times, serif;
+	font-weight: bold;
+	color: #111;
+	padding-top: 18px;
+}
